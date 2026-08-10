@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Automatic YouTube Summarizer
 
 ## Project Title
@@ -38,3 +39,6 @@ to generate a summary, detailed notes, and a recap video.
 ## Project Status
 
 Development Started - August 2026
+=======
+# AutoNote2Video
+>>>>>>> 7eb61c8b2e88151e45a4e53510e57b471e4d23a9
