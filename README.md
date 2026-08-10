@@ -12,6 +12,36 @@ This project is an AI-powered application that takes a
 YouTube video URL and automatically processes the video
 to generate a summary, detailed notes, and a recap video.
 
+## System Architecture
+
+The system follows this workflow:
+
+YouTube URL
+↓
+YouTube Video Download
+↓
+Audio Extraction using FFmpeg
+↓
+Speech-to-Text using Whisper
+↓
+Transcript
+↓
+Gemini Large Language Model
+↓
+Summary + Notes + Quiz
+↓
+PDF Generation
+↓
+Recap Script
+↓
+Text-to-Speech
+↓
+Slides / Images
+↓
+Recap Video
+↓
+Final Output
+
 ## Main Features
 
 - YouTube video downloading
