@@ -42,6 +42,65 @@ Recap Video
 ↓
 Final Output
 
+## Project Milestones
+
+### Milestone 1 — Project Setup
+- Create project structure
+- Set up Python virtual environment
+- Create GitHub repository
+- Create Streamlit interface
+- Configure project dependencies
+
+### Milestone 2 — YouTube Video Processing
+- Accept YouTube video URL
+- Download YouTube video
+- Extract audio from video
+- Store downloaded files safely
+
+### Milestone 3 — Speech-to-Text
+- Process extracted audio
+- Convert speech into text using Whisper
+- Generate and store transcript
+- Clean and preprocess transcript
+
+### Milestone 4 — AI Processing
+- Integrate Gemini API
+- Generate video summary
+- Generate detailed notes
+- Generate quiz questions
+- Generate recap video script
+
+### Milestone 5 — PDF Generation
+- Format generated notes
+- Create PDF document
+- Add PDF download option
+
+### Milestone 6 — Recap Video Generation
+- Generate narration from recap script
+- Convert text to speech
+- Generate/select visual content
+- Combine visuals and narration
+- Add subtitles
+- Generate final recap video
+
+### Milestone 7 — Streamlit Application
+- Build complete user interface
+- Add processing status/progress
+- Display summary and notes
+- Add PDF download
+- Add recap video preview/download
+- Add error handling
+
+### Milestone 8 — Testing and Documentation
+- Test different YouTube videos
+- Fix bugs
+- Improve processing speed
+- Test generated summaries and notes
+- Update README
+- Prepare project report
+- Prepare presentation
+- Prepare demo video
+
 ## Main Features
 
 - YouTube video downloading
