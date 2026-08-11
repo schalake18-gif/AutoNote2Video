@@ -3,10 +3,12 @@ __pycache__/
 .env
 *.pyc
 
-downloads/
-audio/
-transcript/
-output/
-temp/
+downloads/*
+audio/*
+transcript/*
+output/*
+recap_video/*
+pdf/*
+temp/*
 
 .streamlit/secrets.toml
